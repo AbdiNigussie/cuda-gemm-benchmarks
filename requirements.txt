@@ -1,0 +1,2 @@
+verilator==5.48.0
+systemc==3.0.2.1

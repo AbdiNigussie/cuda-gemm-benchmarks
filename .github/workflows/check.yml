@@ -1,0 +1,21 @@
+name: FP32 model and RTL replay
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  rtl:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Install open-source tools
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -r requirements.txt
+      - name: Rebuild and run
+        run: |
+          source .venv/bin/activate
+          export VERILATOR=$(command -v verilator-cli)
+          make reproduce

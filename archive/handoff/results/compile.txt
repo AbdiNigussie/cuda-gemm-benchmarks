@@ -1,0 +1,17 @@
+nvcc -std=c++17 -O3 -lineinfo -arch=sm_89 -Xptxas=-v gemm.cu -o gemm -lcublas
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z6directILb0EEvPKfS1_Pfiii' for 'sm_89'
+ptxas info    : Function properties for _Z6directILb0EEvPKfS1_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 388 bytes cmem[0]
+ptxas info    : Compile time = 8.690 ms
+ptxas info    : Compiling entry function '_Z6directILb1EEvPKfS1_Pfiii' for 'sm_89'
+ptxas info    : Function properties for _Z6directILb1EEvPKfS1_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 388 bytes cmem[0]
+ptxas info    : Compile time = 7.412 ms
+ptxas info    : Compiling entry function '_Z5tiledPKfS0_Pfiii' for 'sm_89'
+ptxas info    : Function properties for _Z5tiledPKfS0_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 5120 bytes smem, 388 bytes cmem[0]
+ptxas info    : Compile time = 9.617 ms

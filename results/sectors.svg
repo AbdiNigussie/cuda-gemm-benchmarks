@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="400" viewBox="0 0 780 400">
+<rect width="780" height="400" fill="#f9fbfd" rx="12"/>
+<g font-family="Arial, sans-serif" fill="#1d3246">
+<text x="26.0" y="32.0" font-size="21" text-anchor="start" font-weight="700">Requested 32-byte sectors for FP32 input loads</text>
+<text x="26.0" y="54.0" font-size="13" text-anchor="start" font-weight="400">Source model cross-checked against kernel emulation and RTL replay. Cache effects excluded.</text>
+<text x="26.0" y="102.0" font-size="12" text-anchor="start" font-weight="700">Sectors (log scale)</text>
+<rect x="34.0" y="70" width="11" height="11" rx="2" fill="#105f97"/>
+<text x="51.0" y="80.0" font-size="13" text-anchor="start" font-weight="400">strided</text>
+<rect x="214.0" y="70" width="11" height="11" rx="2" fill="#c14827"/>
+<text x="231.0" y="80.0" font-size="13" text-anchor="start" font-weight="400">coalesced</text>
+<rect x="394.0" y="70" width="11" height="11" rx="2" fill="#07836e"/>
+<text x="411.0" y="80.0" font-size="13" text-anchor="start" font-weight="400">tiled</text>
+<rect x="574.0" y="70" width="11" height="11" rx="2" fill="#724aac"/>
+<text x="591.0" y="80.0" font-size="13" text-anchor="start" font-weight="400">blocked</text>
+<path d="M92 320.0H722" stroke="#cfdae4"/>
+<text x="80.0" y="324.0" font-size="12" text-anchor="end" font-weight="400">100</text>
+<path d="M92 269.5H722" stroke="#cfdae4"/>
+<text x="80.0" y="273.5" font-size="12" text-anchor="end" font-weight="400">1000</text>
+<path d="M92 219.0H722" stroke="#cfdae4"/>
+<text x="80.0" y="223.0" font-size="12" text-anchor="end" font-weight="400">10000</text>
+<path d="M92 168.5H722" stroke="#cfdae4"/>
+<text x="80.0" y="172.5" font-size="12" text-anchor="end" font-weight="400">100000</text>
+<path d="M92 118.0H722" stroke="#cfdae4"/>
+<text x="80.0" y="122.0" font-size="12" text-anchor="end" font-weight="400">1e+06</text>
+<text x="169.5" y="343.0" font-size="12" text-anchor="middle" font-weight="400">32x32x32</text>
+<text x="324.5" y="343.0" font-size="12" text-anchor="middle" font-weight="400">37x65x29</text>
+<text x="479.5" y="343.0" font-size="12" text-anchor="middle" font-weight="400">64x64x64</text>
+<text x="634.5" y="343.0" font-size="12" text-anchor="middle" font-weight="400">17x35x71</text>
+<rect x="109.50" y="192.29" width="28.0" height="127.71" fill="#105f97"><title>33792</title></rect>
+<rect x="264.50" y="175.25" width="28.0" height="144.75" fill="#105f97"><title>73515</title></rect>
+<rect x="419.50" y="146.69" width="28.0" height="173.31" fill="#105f97"><title>270336</title></rect>
+<rect x="574.50" y="186.14" width="28.0" height="133.86" fill="#105f97"><title>44730</title></rect>
+<rect x="139.50" y="233.68" width="28.0" height="86.32" fill="#c14827"><title>5120</title></rect>
+<rect x="294.50" y="210.51" width="28.0" height="109.49" fill="#c14827"><title>14726</title></rect>
+<rect x="449.50" y="188.08" width="28.0" height="131.92" fill="#c14827"><title>40960</title></rect>
+<rect x="604.50" y="219.42" width="28.0" height="100.58" fill="#c14827"><title>9809</title></rect>
+<rect x="169.50" y="279.29" width="28.0" height="40.71" fill="#07836e"><title>640</title></rect>
+<rect x="324.50" y="253.69" width="28.0" height="66.31" fill="#07836e"><title>2056</title></rect>
+<rect x="479.50" y="233.68" width="28.0" height="86.32" fill="#07836e"><title>5120</title></rect>
+<rect x="634.50" y="257.98" width="28.0" height="62.02" fill="#07836e"><title>1691</title></rect>
+<rect x="199.50" y="290.49" width="28.0" height="29.51" fill="#724aac"><title>384</title></rect>
+<rect x="354.50" y="261.59" width="28.0" height="58.41" fill="#724aac"><title>1434</title></rect>
+<rect x="509.50" y="244.89" width="28.0" height="75.11" fill="#724aac"><title>3072</title></rect>
+<rect x="664.50" y="264.50" width="28.0" height="55.50" fill="#724aac"><title>1256</title></rect>
+<text x="406.0" y="376.0" font-size="14" text-anchor="middle" font-weight="600">M × N × K</text>
+</g></svg>

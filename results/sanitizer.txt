@@ -1,0 +1,9 @@
+========= COMPUTE-SANITIZER
+NVIDIA GeForce RTX 4060 Laptop GPU sm_89 driver=13010 runtime=13020
+========= Error: Failed to initialize WDDM debugger interface. Please run EnableDebuggerInterface.bat as an administrator
+========= 
+========= Error: Device not supported. Please refer to the "Supported Devices" section of the sanitizer documentation
+========= 
+cuBLAS=130300 math=pedantic seed=2027
+PASS 9 shapes x 5 implementations
+========= ERROR SUMMARY: 2 errors

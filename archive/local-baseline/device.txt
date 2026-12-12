@@ -1,0 +1,1 @@
+NVIDIA GeForce RTX 4060 Laptop GPU sm_89 driver=13010 runtime=13020
